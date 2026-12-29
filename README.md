@@ -45,7 +45,9 @@ My approach is to build real projects, understand how they work, document engine
 
 ---
 
-## Featured project
+## Featured projects
+
+[Finance Core](#finance-core) · [Personal website & engineering blog](#rxxmis-website)
 
 ### Finance Core
 
@@ -61,7 +63,7 @@ The initial goal is to build a reliable Android application that operates entire
 
 Beyond personal finance management, Finance Core serves as a hands-on engineering project covering the entire software development lifecycle.
 
-### Planned capabilities
+#### Planned capabilities
 
 - Income and expense management
 - Multi-level customizable categories
@@ -79,7 +81,7 @@ Beyond personal finance management, Finance Core serves as a hands-on engineerin
 - Encrypted backups and recovery
 - Optional cloud synchronization
 
-### Engineering principles
+#### Engineering principles
 
 | Principle | Approach |
 | :--- | :--- |
@@ -91,7 +93,7 @@ Beyond personal finance management, Finance Core serves as a hands-on engineerin
 | Maintainability | Modular components, technical documentation, and architectural decisions. |
 | Automation | Reproducible development environments and automated delivery pipelines. |
 
-### Target technology stack
+#### Target technology stack
 
 | Layer | Technologies |
 | :--- | :--- |
@@ -105,7 +107,7 @@ Beyond personal finance management, Finance Core serves as a hands-on engineerin
 | CI/CD | GitHub Actions |
 | Deployment | Linux, VPS |
 
-### Development roadmap
+#### Development roadmap
 
 ```text
 01  Mobile application & financial domain
@@ -129,6 +131,14 @@ The broader goal of this project is to gain practical experience in:
 - Deployment and operational reliability
 
 **Current status:** Early development. The capabilities and technologies described above represent the project roadmap and target architecture.
+
+### Rxxmis Website
+
+![Status](https://img.shields.io/badge/Status-Planning-B91C1C?style=flat-square&labelColor=202124)
+
+I'm planning a personal website and engineering blog where I'll write about Linux, infrastructure, and the projects I'm building. I want each post to answer a question I ran into, show what I tried, and explain how I checked the result.
+
+I'll build and run the site myself, starting with a few static pages. As I add deployment checks, monitoring, and a way to roll back changes, I'll document how the site works behind the scenes.
 
 ---
 
